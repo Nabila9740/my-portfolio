@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="en" data-theme="nabila-dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Nabila Sharif — Frontend Developer and Computer Science & Engineering undergraduate at United International University (UIU), exploring web development, Data Science, and Bioinformatics."
+    />
+    <meta name="theme-color" content="#050914" />
+    <title>Nabila Sharif — Frontend Developer</title>
+
+    <!-- Inline theme hydration to prevent flash on load -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nabila-portfolio-theme");
+          if (t === "nabila-light" || t === "nabila-dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon (minimal NS monogram SVG data URI) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a1124'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3ENS%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- daisyUI v5 + Tailwind CSS v4 -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom Portfolio Styles & daisyUI Themes -->
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+
+  <body class="min-h-screen antialiased selection:bg-violet-500/30 selection:text-white">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Subtle Ambient Background -->
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="ambient-orb orb-3"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <!-- =====================================================================
+         Sticky Responsive Navbar
+         ===================================================================== -->
+    <header id="site-navbar" class="site-navbar fixed top-0 inset-x-0 z-50">
+      <div class="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <!-- Brand -->
+        <a
+          href="#home"
+          class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-primary-custom flex items-center gap-2.5 shrink-0"
+          aria-label="Nabila Sharif — Home"
+        >
+          <span
+            class="w-9 h-9 rounded-xl flex items-center justify-center text-sm font-extrabold text-white shadow-lg"
+            style="background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 65%, #38bdf8 100%)"
+            aria-hidden="true"
+            >NS</span
+          >
+          <span>Nabila<span class="text-gradient">.</span></span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+          <a href="#home" data-nav-section="home" class="nav-link-item is-active" aria-current="location">Home</a>
+          <a href="#about" data-nav-section="about" class="nav-link-item">About</a>
+          <a href="#skills" data-nav-section="skills" class="nav-link-item">Skills</a>
+          <a href="#education" data-nav-section="education" class="nav-link-item">Education</a>
+          <a href="#experience" data-nav-section="experience" class="nav-link-item">Experience</a>
+          <a href="#projects" data-nav-section="projects" class="nav-link-item">Projects</a>
+          <a href="#contact" data-nav-section="contact" class="nav-link-item">Contact</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2">
+          <!-- Theme Toggle -->
+          <button
+            type="button"
+            data-theme-toggle
+            class="btn btn-sm btn-circle btn-glass"
+            aria-label="Switch to light theme"
+            aria-pressed="false"
+            title="Switch to light theme"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg class="icon-sun w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg class="icon-moon w-4 h-4 text-violet-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <!-- Compact Resume CTA on desktop -->
+          <a
+            href="/resume/Nabila-Sharif-Resume.pdf"
+            data-resume-download
+            class="hidden sm:inline-flex btn btn-sm btn-gradient rounded-full px-4 font-semibold"
+          >
+            Resume
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden btn btn-sm btn-square btn-glass"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg data-menu-open class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <svg data-menu-close class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden px-4 pt-2 pb-4">
+        <nav
+          aria-label="Mobile navigation"
+          class="glass-card p-3 flex flex-col gap-1 max-w-6xl mx-auto"
+        >
+          <a href="#home" data-nav-section="home" class="nav-link-item px-3 py-2.5">Home</a>
+          <a href="#about" data-nav-section="about" class="nav-link-item px-3 py-2.5">About</a>
+          <a href="#skills" data-nav-section="skills" class="nav-link-item px-3 py-2.5">Skills</a>
+          <a href="#education" data-nav-section="education" class="nav-link-item px-3 py-2.5">Education</a>
+          <a href="#experience" data-nav-section="experience" class="nav-link-item px-3 py-2.5">Experience</a>
+          <a href="#projects" data-nav-section="projects" class="nav-link-item px-3 py-2.5">Projects</a>
+          <a href="#contact" data-nav-section="contact" class="nav-link-item px-3 py-2.5">Contact</a>
+          <div class="pt-2 mt-1 border-t border-white/10">
+            <a
+              href="/resume/Nabila-Sharif-Resume.pdf"
+              data-resume-download
+              class="btn btn-sm btn-gradient w-full rounded-full font-semibold"
+            >
+              Download Resume
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ===================================================================
+           HERO SECTION
+           =================================================================== -->
+      <section id="home" class="pt-28 pb-20 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+            <!-- Left Column: Intro -->
+            <div class="lg:col-span-7 reveal">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full tech-chip mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
+                <span class="text-xs font-medium tracking-wide">CSE Undergraduate &middot; UIU, Dhaka</span>
+              </div>
+
+              <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-primary-custom">
+                Hi, I&rsquo;m
+                <span class="text-gradient block sm:inline">Nabila Sharif</span>
+              </h1>
+
+              <p class="mt-4 text-lg sm:text-xl font-semibold text-secondary-custom flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>Frontend Developer</span>
+                <span class="hidden sm:inline text-muted-custom" aria-hidden="true">&bull;</span>
+                <span class="w-full sm:w-auto font-normal text-base sm:text-lg text-muted-custom">Exploring Data Science &amp; Bioinformatics</span>
+              </p>
+
+              <p class="mt-5 text-base sm:text-[1.06rem] leading-relaxed text-secondary-custom max-w-xl">
+                I&rsquo;m a Computer Science &amp; Engineering student at United International University
+                building clean, responsive, and user-focused web interfaces while strengthening my
+                foundations in programming, databases, and software problem-solving.
+              </p>
+
+              <!-- Primary CTAs -->
+              <div class="mt-8 flex flex-wrap items-center gap-3.5">
+                <a
+                  href="#projects"
+                  class="btn btn-gradient rounded-full px-6 font-semibold gap-2"
+                >
+                  <span>View Projects</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+
+                <a
+                  href="/resume/Nabila-Sharif-Resume.pdf"
+                  data-resume-download
+                  class="btn btn-glass rounded-full px-6 font-semibold gap-2"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+
+              <!-- Social Links -->
+              <div class="mt-8 flex items-center gap-3">
+                <span class="text-xs font-mono-label uppercase tracking-widest text-muted-custom mr-1">Connect</span>
+                <a
+                  href="https://github.com/Nabila9740"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-circle btn-glass"
+                  aria-label="Visit Nabila Sharif's GitHub profile (opens in new tab)"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/NabilaSharif01/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-circle btn-glass"
+                  aria-label="Visit Nabila Sharif's LinkedIn profile (opens in new tab)"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                  </svg>
+                </a>
+                <a
+                  href="mailto:nabilasharif1245@gmail.com"
+                  class="btn btn-sm btn-circle btn-glass"
+                  aria-label="Send email to Nabila Sharif"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Framed Portrait Slot -->
+            <div class="lg:col-span-5 reveal reveal-delay-2">
+              <div class="portrait-shell">
+                <div class="portrait-ring">
+                  <div
+                    class="portrait-inner"
+                    data-asset-slot="profile"
+                    data-asset-alt="Portrait of Nabila Sharif, Frontend Developer"
+                  >
+                    <!-- Graceful fallback shown until public/images/profile.png is added -->
+                    <div data-asset-fallback class="portrait-monogram">
+                      <div class="portrait-monogram-badge" aria-hidden="true">NS</div>
+                      <p class="font-display font-bold text-white text-lg tracking-tight">Nabila Sharif</p>
+                      <p class="text-slate-300 text-sm mt-1">Frontend Developer</p>
+                      <p class="mt-4 text-[11px] font-mono-label text-slate-400 border border-white/10 rounded-full px-3 py-1 bg-white/5">
+                        Add public/images/profile.png
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Info Chips -->
+                <div class="glass-card px-3.5 py-2.5 flex items-center gap-2.5 absolute -bottom-4 left-3 sm:-left-6 max-w-[14rem]">
+                  <span class="w-8 h-8 rounded-lg bg-violet-500/20 text-violet-400 grid place-items-center shrink-0" aria-hidden="true">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs font-semibold text-primary-custom truncate">United International Univ.</p>
+                    <p class="text-[11px] text-muted-custom truncate">BSc in CSE</p>
+                  </div>
+                </div>
+
+                <div class="glass-card px-3.5 py-2 flex items-center gap-2 absolute top-4 right-3 sm:top-6 sm:-right-6">
+                  <svg class="w-3.5 h-3.5 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span class="text-xs font-medium text-primary-custom whitespace-nowrap">Dhaka, BD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           ABOUT SECTION
+           =================================================================== -->
+      <section id="about" class="section-band py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-5 reveal">
+              <span class="section-eyebrow">01 / About</span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+                Curious mind, <span class="text-gradient">structured builder.</span>
+              </h2>
+              <p class="mt-4 text-sm font-mono-label text-muted-custom">
+                &ldquo;Dream big, code smart, and keep growing.&rdquo;
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 space-y-5 reveal reveal-delay-1">
+              <p class="text-base sm:text-[1.05rem] leading-relaxed text-secondary-custom">
+                I&rsquo;m <strong class="text-primary-custom font-semibold">Nabila Sharif</strong>, a Computer
+                Science and Engineering undergraduate at
+                <strong class="text-primary-custom font-semibold">United International University (UIU)</strong>
+                in Dhaka, Bangladesh. I enjoy understanding how clean software architecture and
+                thoughtful interfaces come together to solve everyday problems.
+              </p>
+              <p class="text-base sm:text-[1.05rem] leading-relaxed text-secondary-custom">
+                On the development side, I focus on frontend fundamentals&mdash;semantic HTML,
+                modern CSS layout systems, responsive design, and interactive JavaScript&mdash;while
+                practicing core programming with C++, Python, and SQL.
+              </p>
+              <p class="text-base sm:text-[1.05rem] leading-relaxed text-secondary-custom">
+                Alongside web development, I&rsquo;m actively exploring
+                <strong class="text-primary-custom font-semibold">Data Science</strong> and
+                <strong class="text-primary-custom font-semibold">Bioinformatics</strong>, drawn to how
+                data analysis and computational thinking can uncover meaningful insights in real-world
+                domains.
+              </p>
+
+              <!-- Focus Pillars -->
+              <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="glass-card p-4">
+                  <p class="text-xs font-mono-label text-sky-400 uppercase tracking-wider">Focus 01</p>
+                  <p class="mt-1.5 font-display font-semibold text-primary-custom text-sm">Frontend UI</p>
+                  <p class="mt-1 text-xs text-muted-custom leading-relaxed">Responsive, accessible, user-centered web interfaces.</p>
+                </div>
+                <div class="glass-card p-4">
+                  <p class="text-xs font-mono-label text-violet-400 uppercase tracking-wider">Focus 02</p>
+                  <p class="mt-1.5 font-display font-semibold text-primary-custom text-sm">Problem Solving</p>
+                  <p class="mt-1 text-xs text-muted-custom leading-relaxed">Data structures, algorithms, and software fundamentals.</p>
+                </div>
+                <div class="glass-card p-4">
+                  <p class="text-xs font-mono-label text-indigo-400 uppercase tracking-wider">Focus 03</p>
+                  <p class="mt-1.5 font-display font-semibold text-primary-custom text-sm">Data &amp; Bio</p>
+                  <p class="mt-1 text-xs text-muted-custom leading-relaxed">Exploring Data Science and Bioinformatics pathways.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SKILLS SECTION (Strictly Verified Skills — No Fake Percentages)
+           =================================================================== -->
+      <section id="skills" class="py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl reveal">
+            <span class="section-eyebrow">02 / Skills</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+              Technologies &amp; <span class="text-gradient">Core Tools</span>
+            </h2>
+            <p class="mt-3 text-secondary-custom text-base leading-relaxed">
+              Verified technologies from my coursework, GitHub profile, and current frontend
+              projects. No arbitrary proficiency bars&mdash;just tools I genuinely use and learn.
+            </p>
+          </div>
+
+          <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Frontend Development -->
+            <article class="glass-card glass-card-hover p-6 sm:p-7 reveal">
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-xl grid place-items-center bg-violet-500/15 text-violet-400 border border-violet-500/25" aria-hidden="true">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-primary-custom">Frontend Development</h3>
+                  <p class="text-xs text-muted-custom">Markup, layout systems &amp; UI interactivity</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-orange-400" aria-hidden="true"></span>HTML5</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-blue-400" aria-hidden="true"></span>CSS3</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-sky-400" aria-hidden="true"></span>Tailwind CSS</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-violet-400" aria-hidden="true"></span>daisyUI</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-amber-300" aria-hidden="true"></span>Vanilla JavaScript</span>
+              </div>
+            </article>
+
+            <!-- Programming Languages -->
+            <article class="glass-card glass-card-hover p-6 sm:p-7 reveal reveal-delay-1">
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-xl grid place-items-center bg-blue-500/15 text-blue-400 border border-blue-500/25" aria-hidden="true">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <path d="m9 9 3 3-3 3"></path>
+                    <line x1="13" y1="15" x2="15" y2="15"></line>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-primary-custom">Programming Languages</h3>
+                  <p class="text-xs text-muted-custom">Problem solving, coursework &amp; scripting</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-blue-500" aria-hidden="true"></span>C++</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-sky-400" aria-hidden="true"></span>Python</span>
+              </div>
+              <p class="mt-4 text-xs text-muted-custom leading-relaxed">
+                Used for core computer science coursework, logic building, and exploring data analysis.
+              </p>
+            </article>
+
+            <!-- Database -->
+            <article class="glass-card glass-card-hover p-6 sm:p-7 reveal">
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-xl grid place-items-center bg-sky-500/15 text-sky-400 border border-sky-500/25" aria-hidden="true">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-primary-custom">Database</h3>
+                  <p class="text-xs text-muted-custom">Structured data modeling &amp; querying</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-cyan-400" aria-hidden="true"></span>SQL</span>
+              </div>
+              <p class="mt-4 text-xs text-muted-custom leading-relaxed">
+                Practicing relational queries, schema thinking, and database fundamentals.
+              </p>
+            </article>
+
+            <!-- Tools & Technologies -->
+            <article class="glass-card glass-card-hover p-6 sm:p-7 reveal reveal-delay-1">
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-xl grid place-items-center bg-indigo-500/15 text-indigo-400 border border-indigo-500/25" aria-hidden="true">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-primary-custom">Tools &amp; Technologies</h3>
+                  <p class="text-xs text-muted-custom">Workflow, version control &amp; interface design</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-orange-500" aria-hidden="true"></span>Git</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-slate-300" aria-hidden="true"></span>GitHub</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-blue-400" aria-hidden="true"></span>VS Code</span>
+                <span class="tech-chip"><span class="w-2 h-2 rounded-full bg-pink-400" aria-hidden="true"></span>Figma</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           EDUCATION SECTION (No Invented Graduation Year or CGPA)
+           =================================================================== -->
+      <section id="education" class="section-band py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl reveal">
+            <span class="section-eyebrow">03 / Education</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+              Academic <span class="text-gradient">Foundation</span>
+            </h2>
+          </div>
+
+          <article class="mt-10 glass-card glass-card-hover p-6 sm:p-8 lg:p-10 reveal reveal-delay-1">
+            <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-14 h-14 rounded-2xl shrink-0 grid place-items-center text-white shadow-lg"
+                  style="background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%)"
+                  aria-hidden="true"
+                >
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="inline-block text-xs font-mono-label text-sky-400 uppercase tracking-widest mb-1.5">Undergraduate Degree</span>
+                  <h3 class="font-display text-2xl font-bold text-primary-custom">
+                    Bachelor of Science in Computer Science and Engineering
+                  </h3>
+                  <p class="mt-1.5 text-base font-medium text-secondary-custom">
+                    United International University (UIU)
+                  </p>
+                  <p class="mt-1 text-sm text-muted-custom">Dhaka, Bangladesh</p>
+                </div>
+              </div>
+
+              <div class="shrink-0">
+                <span class="tech-chip px-4 py-1.5 text-xs font-medium">Currently Enrolled</span>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-6 border-t border-white/10">
+              <p class="text-xs font-mono-label uppercase tracking-widest text-muted-custom mb-3">
+                Areas of Academic Interest
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="tech-chip">Software Engineering</span>
+                <span class="tech-chip">Data Structures &amp; Algorithms</span>
+                <span class="tech-chip">Data Science &amp; Data Analysis</span>
+                <span class="tech-chip">Bioinformatics &amp; Computational Biology</span>
+                <span class="tech-chip">User-Focused Web Applications</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           EXPERIENCE SECTION (Honest — No Fabricated Jobs/Titles/Dates)
+           =================================================================== -->
+      <section id="experience" class="py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl reveal">
+            <span class="section-eyebrow">04 / Experience</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+              Currently Building <span class="text-gradient">Practical Experience</span>
+            </h2>
+          </div>
+
+          <div class="mt-10 glass-card p-6 sm:p-8 lg:p-10 reveal reveal-delay-1">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-8">
+                <span class="inline-flex items-center gap-2 text-xs font-mono-label uppercase tracking-wider text-emerald-400 mb-3">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                  Open to Internships &amp; Collaborations
+                </span>
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-primary-custom">
+                  Growing through coursework, UI prototyping, and hands-on projects
+                </h3>
+                <p class="mt-3 text-secondary-custom text-base leading-relaxed">
+                  I am currently an undergraduate student focused on building strong practical
+                  foundations rather than listing formal industry roles I haven&rsquo;t held yet.
+                  My hands-on learning comes from academic exercises, Figma-to-HTML/CSS interface
+                  prototyping, and structured multi-page web projects such as U-Care.
+                </p>
+
+                <ul class="mt-5 space-y-2.5 text-sm text-secondary-custom">
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-violet-500/20 text-violet-400 grid place-items-center shrink-0 mt-0.5 text-xs" aria-hidden="true">&#10003;</span>
+                    <span>Designing and coding responsive multi-portal interfaces using HTML5, CSS3, Tailwind CSS, and daisyUI.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 grid place-items-center shrink-0 mt-0.5 text-xs" aria-hidden="true">&#10003;</span>
+                    <span>Practicing Git/GitHub version control and documenting projects cleanly for collaboration.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-sky-500/20 text-sky-400 grid place-items-center shrink-0 mt-0.5 text-xs" aria-hidden="true">&#10003;</span>
+                    <span>Strengthening core foundations in C++, Python, SQL, and Data Science fundamentals.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="lg:col-span-4 flex flex-col gap-3 lg:items-end">
+                <a href="#contact" class="btn btn-gradient rounded-full px-6 font-semibold w-full lg:w-auto">
+                  Get in Touch
+                </a>
+                <a
+                  href="https://github.com/Nabila9740"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-glass rounded-full px-6 font-medium w-full lg:w-auto"
+                >
+                  Explore GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           PROJECTS SECTION (Verified GitHub Status + Individual Detail Pages)
+           =================================================================== -->
+      <section id="projects" class="section-band py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal">
+            <div class="max-w-2xl">
+              <span class="section-eyebrow">05 / Projects</span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+                Featured <span class="text-gradient">Work</span>
+              </h2>
+              <p class="mt-3 text-secondary-custom text-base leading-relaxed">
+                Selected portfolio projects with transparent verification status. Click any card&rsquo;s
+                details page for overview, architecture notes, and asset updates.
+              </p>
+            </div>
+            <a
+              href="https://github.com/Nabila9740"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-glass rounded-full px-4 shrink-0 self-start sm:self-auto"
+            >
+              All GitHub Repos &rarr;
+            </a>
+          </div>
+
+          <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+            <!-- Project 1: Smart Hospital Queue Management System (VERIFIED) -->
+            <article class="glass-card glass-card-hover overflow-hidden flex flex-col reveal">
+              <div
+                class="project-thumb"
+                data-asset-slot="hospital"
+                data-asset-alt="Smart Hospital Queue Management System — U-Care screenshot"
+              >
+                <!-- Real design SVG straight from Nabila9740/Hospital-Management-System -->
+                <img
+                  data-asset-fallback
+                  src="/images/projects/ucare-landing.svg"
+                  alt="U-Care Smart Hospital Queue Management System landing page mockup"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-950/85 text-emerald-300 border border-emerald-400/35 backdrop-blur-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                  Verified Repo
+                </span>
+              </div>
+
+              <div class="p-6 flex flex-col flex-1">
+                <h3 class="font-display font-bold text-xl text-primary-custom leading-snug">
+                  Smart Hospital Queue Management System
+                </h3>
+                <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed flex-1">
+                  <strong>U-Care</strong> &mdash; A multi-portal static web UI prototype featuring
+                  patient, doctor, and admin dashboards alongside an airport-style live token
+                  display board and 25 Figma-designed screens.
+                </p>
+
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="tech-chip text-[11px]">HTML5</span>
+                  <span class="tech-chip text-[11px]">CSS3</span>
+                  <span class="tech-chip text-[11px]">Design Tokens</span>
+                  <span class="tech-chip text-[11px]">Figma SVGs</span>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center gap-2.5">
+                  <a
+                    href="/projects/smart-hospital.html"
+                    class="btn btn-sm btn-gradient rounded-full px-4 font-semibold"
+                  >
+                    View Details
+                  </a>
+                  <a
+                    href="https://github.com/Nabila9740/Hospital-Management-System"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-glass rounded-full px-4 font-medium"
+                    aria-label="View Smart Hospital Queue Management System repository on GitHub (opens in new tab)"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: MediConnect — Medical Website (Placeholder / Unverified) -->
+            <article class="glass-card glass-card-hover overflow-hidden flex flex-col reveal reveal-delay-1">
+              <div
+                class="project-thumb"
+                data-asset-slot="mediconnect"
+                data-asset-alt="MediConnect Medical Website screenshot"
+              >
+                <div data-asset-fallback class="thumb-placeholder thumb-placeholder-mediconnect">
+                  <div class="relative z-10 flex flex-col items-center">
+                    <span class="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/35 text-sky-300 grid place-items-center mb-3" aria-hidden="true">
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 6v12M6 12h12"></path>
+                        <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                      </svg>
+                    </span>
+                    <p class="font-display font-bold text-white text-base">MediConnect</p>
+                    <p class="text-[11px] font-mono-label text-slate-300 mt-1">Add public/images/mediconnect.png</p>
+                  </div>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-950/85 text-amber-300 border border-amber-400/35 backdrop-blur-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400" aria-hidden="true"></span>
+                  Editable Placeholder
+                </span>
+              </div>
+
+              <div class="p-6 flex flex-col flex-1">
+                <h3 class="font-display font-bold text-xl text-primary-custom leading-snug">
+                  MediConnect &mdash; Medical Website
+                </h3>
+                <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed flex-1">
+                  Planned portfolio entry for a medical web interface. No public repository was
+                  found on GitHub yet&mdash;open the details page to review editable placeholders
+                  before publishing.
+                </p>
+
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="tech-chip text-[11px]">HTML5</span>
+                  <span class="tech-chip text-[11px]">CSS / UI</span>
+                  <span class="tech-chip text-[11px]">Repo Pending</span>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2.5">
+                  <a
+                    href="/projects/mediconnect.html"
+                    class="btn btn-sm btn-gradient rounded-full px-4 font-semibold"
+                  >
+                    View Details
+                  </a>
+                  <span class="text-[11px] font-mono-label text-muted-custom">No repo URL yet</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Smart Campus HubOne (Placeholder / Unverified) -->
+            <article class="glass-card glass-card-hover overflow-hidden flex flex-col reveal reveal-delay-2">
+              <div
+                class="project-thumb"
+                data-asset-slot="campus"
+                data-asset-alt="Smart Campus HubOne screenshot"
+              >
+                <div data-asset-fallback class="thumb-placeholder thumb-placeholder-campus">
+                  <div class="relative z-10 flex flex-col items-center">
+                    <span class="w-12 h-12 rounded-2xl bg-violet-500/20 border border-violet-400/35 text-violet-300 grid place-items-center mb-3" aria-hidden="true">
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18"></path>
+                        <path d="M5 21V7l7-4 7 4v14"></path>
+                        <path d="M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"></path>
+                      </svg>
+                    </span>
+                    <p class="font-display font-bold text-white text-base">Smart Campus HubOne</p>
+                    <p class="text-[11px] font-mono-label text-slate-300 mt-1">Add public/images/campus-hub.png</p>
+                  </div>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-950/85 text-amber-300 border border-amber-400/35 backdrop-blur-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400" aria-hidden="true"></span>
+                  Editable Placeholder
+                </span>
+              </div>
+
+              <div class="p-6 flex flex-col flex-1">
+                <h3 class="font-display font-bold text-xl text-primary-custom leading-snug">
+                  Smart Campus HubOne
+                </h3>
+                <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed flex-1">
+                  Planned portfolio entry for a campus utility platform. No public repository was
+                  found on GitHub yet&mdash;open the details page to update verified features,
+                  stack, and links.
+                </p>
+
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="tech-chip text-[11px]">HTML5</span>
+                  <span class="tech-chip text-[11px]">UI Concept</span>
+                  <span class="tech-chip text-[11px]">Repo Pending</span>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2.5">
+                  <a
+                    href="/projects/smart-campus.html"
+                    class="btn btn-sm btn-gradient rounded-full px-4 font-semibold"
+                  >
+                    View Details
+                  </a>
+                  <span class="text-[11px] font-mono-label text-muted-custom">No repo URL yet</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           CONTACT SECTION (Static Handoff — No Fake Backend)
+           =================================================================== -->
+      <section id="contact" class="py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl reveal">
+            <span class="section-eyebrow">06 / Contact</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-primary-custom">
+              Let&rsquo;s <span class="text-gradient">Connect</span>
+            </h2>
+            <p class="mt-3 text-secondary-custom text-base leading-relaxed">
+              Whether you&rsquo;d like to talk about frontend collaboration, student projects,
+              or learning opportunities, feel free to reach out through any of the channels below.
+            </p>
+          </div>
+
+          <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Direct Contact Info -->
+            <div class="lg:col-span-5 space-y-4 reveal">
+              <!-- Email -->
+              <div class="glass-card glass-card-hover p-5 flex items-center justify-between gap-3">
+                <a href="mailto:nabilasharif1245@gmail.com" class="flex items-center gap-3.5 min-w-0 flex-1">
+                  <span class="w-11 h-11 rounded-xl bg-violet-500/15 text-violet-400 border border-violet-500/25 grid place-items-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs font-mono-label text-muted-custom uppercase tracking-wider">Email</p>
+                    <p class="text-sm font-medium text-primary-custom truncate">nabilasharif1245@gmail.com</p>
+                  </div>
+                </a>
+                <button
+                  type="button"
+                  data-copy-value="nabilasharif1245@gmail.com"
+                  data-copy-label="Email"
+                  class="btn btn-xs btn-glass rounded-full px-3 shrink-0"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <!-- Phone -->
+              <div class="glass-card glass-card-hover p-5 flex items-center justify-between gap-3">
+                <a href="tel:+8801887645890" class="flex items-center gap-3.5 min-w-0 flex-1">
+                  <span class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-400 border border-blue-500/25 grid place-items-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs font-mono-label text-muted-custom uppercase tracking-wider">Phone</p>
+                    <p class="text-sm font-medium text-primary-custom truncate">+8801887645890</p>
+                  </div>
+                </a>
+                <button
+                  type="button"
+                  data-copy-value="+8801887645890"
+                  data-copy-label="Phone number"
+                  class="btn btn-xs btn-glass rounded-full px-3 shrink-0"
+                  aria-label="Copy phone number"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <!-- GitHub & LinkedIn -->
+              <div class="grid grid-cols-2 gap-4">
+                <a
+                  href="https://github.com/Nabila9740"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="glass-card glass-card-hover p-4 flex items-center gap-3"
+                >
+                  <svg class="w-5 h-5 text-primary-custom shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                  </svg>
+                  <div class="min-w-0">
+                    <p class="text-xs font-semibold text-primary-custom">GitHub</p>
+                    <p class="text-[11px] text-muted-custom truncate">Nabila9740</p>
+                  </div>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/NabilaSharif01/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="glass-card glass-card-hover p-4 flex items-center gap-3"
+                >
+                  <svg class="w-5 h-5 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                  </svg>
+                  <div class="min-w-0">
+                    <p class="text-xs font-semibold text-primary-custom">LinkedIn</p>
+                    <p class="text-[11px] text-muted-custom truncate">NabilaSharif01</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Validated Message Composer (Honest Static Handoff) -->
+            <div class="lg:col-span-7 reveal reveal-delay-1">
+              <div class="glass-card p-6 sm:p-8">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                  <h3 class="font-display font-bold text-xl text-primary-custom">Draft a Message</h3>
+                  <span class="text-[11px] font-mono-label px-2.5 py-1 rounded-full tech-chip">
+                    No backend connected &middot; Opens email draft
+                  </span>
+                </div>
+
+                <form id="contact-form" novalidate class="space-y-4">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="contact-name" class="block text-xs font-semibold text-secondary-custom mb-1.5">Your Name</label>
+                      <input
+                        id="contact-name"
+                        name="name"
+                        type="text"
+                        required
+                        autocomplete="name"
+                        placeholder="Enter your name"
+                        class="input input-bordered w-full bg-base-100/70"
+                      />
+                      <p data-error-for="contact-name" class="hidden mt-1 text-xs text-rose-400" role="alert"></p>
+                    </div>
+
+                    <div>
+                      <label for="contact-email" class="block text-xs font-semibold text-secondary-custom mb-1.5">Your Email</label>
+                      <input
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        required
+                        autocomplete="email"
+                        placeholder="you@example.com"
+                        class="input input-bordered w-full bg-base-100/70"
+                      />
+                      <p data-error-for="contact-email" class="hidden mt-1 text-xs text-rose-400" role="alert"></p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="contact-subject" class="block text-xs font-semibold text-secondary-custom mb-1.5">Subject</label>
+                    <input
+                      id="contact-subject"
+                      name="subject"
+                      type="text"
+                      required
+                      placeholder="Collaboration, project feedback, or opportunity"
+                      class="input input-bordered w-full bg-base-100/70"
+                    />
+                    <p data-error-for="contact-subject" class="hidden mt-1 text-xs text-rose-400" role="alert"></p>
+                  </div>
+
+                  <div>
+                    <label for="contact-message" class="block text-xs font-semibold text-secondary-custom mb-1.5">Message</label>
+                    <textarea
+                      id="contact-message"
+                      name="message"
+                      rows="4"
+                      required
+                      placeholder="Write your message here..."
+                      class="textarea textarea-bordered w-full bg-base-100/70"
+                    ></textarea>
+                    <p data-error-for="contact-message" class="hidden mt-1 text-xs text-rose-400" role="alert"></p>
+                  </div>
+
+                  <div class="pt-1 flex flex-wrap items-center gap-3">
+                    <button type="submit" class="btn btn-gradient rounded-full px-6 font-semibold">
+                      Prepare Email Draft
+                    </button>
+                    <a
+                      href="mailto:nabilasharif1245@gmail.com"
+                      class="text-xs text-muted-custom hover:text-primary-custom underline underline-offset-4"
+                    >
+                      Or email directly
+                    </a>
+                  </div>
+
+                  <div id="contact-form-status" class="hidden pt-2" aria-live="polite"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="border-t border-white/10 py-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="text-center md:text-left">
+            <a href="#home" class="font-display font-extrabold text-lg text-primary-custom">
+              Nabila Sharif<span class="text-gradient">.</span>
+            </a>
+            <p class="mt-1 text-xs text-muted-custom">
+              &copy; <span data-current-year>2026</span> Nabila Sharif &middot; Built with HTML5, Tailwind CSS, daisyUI &amp; Vanilla JS.
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-secondary-custom">
+            <a href="#about" class="hover:text-primary-custom transition-colors">About</a>
+            <a href="#skills" class="hover:text-primary-custom transition-colors">Skills</a>
+            <a href="#education" class="hover:text-primary-custom transition-colors">Education</a>
+            <a href="#experience" class="hover:text-primary-custom transition-colors">Experience</a>
+            <a href="#projects" class="hover:text-primary-custom transition-colors">Projects</a>
+            <a href="#contact" class="hover:text-primary-custom transition-colors">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-2.5">
+            <a
+              href="https://github.com/Nabila9740"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-xs btn-circle btn-glass"
+              aria-label="GitHub profile (opens in new tab)"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/NabilaSharif01/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-xs btn-circle btn-glass"
+              aria-label="LinkedIn profile (opens in new tab)"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Friendly Resume Fallback Modal (shown when PDF is not yet uploaded) -->
+    <dialog id="resume-fallback-modal" class="modal">
+      <div class="modal-box glass-card max-w-md border border-white/15">
+        <h3 class="font-display font-bold text-lg text-primary-custom">Resume Not Uploaded Yet</h3>
+        <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed">
+          The resume PDF file isn&rsquo;t available at
+          <code class="font-mono-label text-xs px-1.5 py-0.5 rounded bg-base-300 text-primary-custom">/resume/Nabila-Sharif-Resume.pdf</code>
+          yet.
+        </p>
+        <p class="mt-2 text-xs text-muted-custom leading-relaxed">
+          To enable one-click downloads, place your PDF at
+          <code class="font-mono-label px-1 py-0.5 rounded bg-base-300">public/resume/Nabila-Sharif-Resume.pdf</code>
+          and run the build script (or deploy to Netlify).
+        </p>
+        <div class="modal-action mt-5 flex flex-wrap gap-2 justify-end">
+          <a href="mailto:nabilasharif1245@gmail.com?subject=Resume%20Request" class="btn btn-sm btn-gradient rounded-full px-4">
+            Request via Email
+          </a>
+          <form method="dialog">
+            <button class="btn btn-sm btn-glass rounded-full px-4">Close</button>
+          </form>
+        </div>
+      </div>
+      <form method="dialog" class="modal-backdrop">
+        <button aria-label="Close modal">close</button>
+      </form>
+    </dialog>
+
+    <!-- Scripts -->
+    <script src="/assets/js/asset-manifest.js"></script>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

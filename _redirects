@@ -1,0 +1,4 @@
+# Clean static URL support (optional)
+/projects/smart-hospital   /projects/smart-hospital.html   200
+/projects/mediconnect      /projects/mediconnect.html      200
+/projects/smart-campus     /projects/smart-campus.html     200

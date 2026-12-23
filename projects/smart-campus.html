@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" data-theme="nabila-dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Editable project details page for Smart Campus HubOne by Nabila Sharif."
+    />
+    <meta name="theme-color" content="#050914" />
+    <title>Smart Campus HubOne — Nabila Sharif</title>
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nabila-portfolio-theme");
+          if (t === "nabila-light" || t === "nabila-dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a1124'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3ENS%3C/text%3E%3C/svg%3E"
+    />
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+
+  <body class="min-h-screen antialiased selection:bg-violet-500/30 selection:text-white">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <!-- Shared Navbar -->
+    <header id="site-navbar" class="site-navbar fixed top-0 inset-x-0 z-50">
+      <div class="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <a href="/#home" class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-primary-custom flex items-center gap-2.5 shrink-0">
+          <span class="w-9 h-9 rounded-xl flex items-center justify-center text-sm font-extrabold text-white shadow-lg" style="background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 65%, #38bdf8 100%)" aria-hidden="true">NS</span>
+          <span>Nabila<span class="text-gradient">.</span></span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+          <a href="/#home" class="nav-link-item">Home</a>
+          <a href="/#about" class="nav-link-item">About</a>
+          <a href="/#skills" class="nav-link-item">Skills</a>
+          <a href="/#education" class="nav-link-item">Education</a>
+          <a href="/#experience" class="nav-link-item">Experience</a>
+          <a href="/#projects" class="nav-link-item is-active" aria-current="page">Projects</a>
+          <a href="/#contact" class="nav-link-item">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button type="button" data-theme-toggle class="btn btn-sm btn-circle btn-glass" aria-label="Switch to light theme" aria-pressed="false" title="Switch to light theme">
+            <svg class="icon-sun w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+            <svg class="icon-moon w-4 h-4 text-violet-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+          <a href="/resume/Nabila-Sharif-Resume.pdf" data-resume-download class="hidden sm:inline-flex btn btn-sm btn-gradient rounded-full px-4 font-semibold">Resume</a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden btn btn-sm btn-square btn-glass" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg data-menu-open class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+            <svg data-menu-close class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden px-4 pt-2 pb-4">
+        <nav aria-label="Mobile navigation" class="glass-card p-3 flex flex-col gap-1 max-w-6xl mx-auto">
+          <a href="/#home" class="nav-link-item px-3 py-2.5">Home</a>
+          <a href="/#about" class="nav-link-item px-3 py-2.5">About</a>
+          <a href="/#skills" class="nav-link-item px-3 py-2.5">Skills</a>
+          <a href="/#education" class="nav-link-item px-3 py-2.5">Education</a>
+          <a href="/#experience" class="nav-link-item px-3 py-2.5">Experience</a>
+          <a href="/#projects" class="nav-link-item px-3 py-2.5 is-active">Projects</a>
+          <a href="/#contact" class="nav-link-item px-3 py-2.5">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="pt-28 pb-20 sm:pt-32">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="/#projects" class="inline-flex items-center gap-2 text-sm font-medium text-secondary-custom hover:text-primary-custom transition-colors mb-8">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+          <span>Back to Projects</span>
+        </a>
+
+        <header class="reveal">
+          <div class="flex flex-wrap items-center gap-2.5 mb-4">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-500 border border-amber-500/35">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400" aria-hidden="true"></span>
+              Repository Not Found Publicly &mdash; Editable Placeholder
+            </span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-primary-custom leading-tight">
+            Smart Campus <span class="text-gradient">HubOne</span>
+          </h1>
+
+          <div class="mt-6 placeholder-callout">
+            <p class="font-semibold text-primary-custom text-sm">Verification Notice</p>
+            <p class="mt-1 text-xs sm:text-sm leading-relaxed">
+              No public repository named <strong>Smart Campus HubOne</strong> was found under
+              <code class="font-mono-label">github.com/Nabila9740</code> during inspection. All
+              project sections below are marked as editable placeholders so no unverified details,
+              features, or URLs are fabricated.
+            </p>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2.5">
+            <span class="tech-chip px-4 py-2 text-xs">GitHub URL: Pending (add verified repo link)</span>
+            <span class="tech-chip px-4 py-2 text-xs">Live Demo: Pending (add deployed URL)</span>
+          </div>
+        </header>
+
+        <!-- Screenshot Slot -->
+        <section class="mt-10 reveal reveal-delay-1" aria-label="Project screenshot slot">
+          <div class="glass-card overflow-hidden aspect-[16/9]" data-asset-slot="campus" data-asset-alt="Smart Campus HubOne screenshot">
+            <div data-asset-fallback class="thumb-placeholder thumb-placeholder-campus">
+              <div class="relative z-10 flex flex-col items-center max-w-md">
+                <span class="w-14 h-14 rounded-2xl bg-violet-500/20 border border-violet-400/35 text-violet-300 grid place-items-center mb-4" aria-hidden="true">
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"></path></svg>
+                </span>
+                <p class="font-display font-bold text-white text-xl">Smart Campus HubOne Screenshot Slot</p>
+                <p class="text-xs font-mono-label text-slate-300 mt-2">
+                  Save your real screenshot to public/images/campus-hub.png and rebuild.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Editable Sections -->
+        <section class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">1. Project Overview</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Replace this section with a clear summary of Smart Campus
+              HubOne&mdash;its purpose, target campus users, and current progress.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">2. Problem Statement</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Explain the real student or campus workflow problem this
+              project addresses.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">3. Main Features</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Add verified modules, screens, or user capabilities after
+              publishing or reviewing the project source code.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">4. Technology Stack</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] List the confirmed frontend, backend, database, or design tools
+              used in Smart Campus HubOne.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">5. My Role &amp; Contributions</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Clarify whether this is an individual or team project and state
+              your exact contributions.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">6. Development Challenges</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Record the technical or design challenges encountered during
+              development.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">7. Solutions Implemented</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Explain how those challenges were solved.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">8. Future Improvements</h2>
+            <p class="text-sm text-muted-custom leading-relaxed">
+              [Editable placeholder] Share planned features, testing, or deployment milestones.
+            </p>
+          </article>
+        </section>
+
+        <div class="mt-12 flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-white/10">
+          <a href="/projects/mediconnect.html" class="btn btn-glass rounded-full px-5">&larr; Previous: MediConnect</a>
+          <a href="/#projects" class="btn btn-gradient rounded-full px-5">Back to All Projects &rarr;</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="border-t border-white/10 py-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <p class="text-xs text-muted-custom">&copy; <span data-current-year>2026</span> Nabila Sharif &middot; United International University (UIU)</p>
+        <div class="flex flex-wrap items-center gap-5 text-xs text-secondary-custom">
+          <a href="/#home" class="hover:text-primary-custom">Home</a>
+          <a href="/#projects" class="hover:text-primary-custom">Projects</a>
+          <a href="/#contact" class="hover:text-primary-custom">Contact</a>
+          <a href="https://github.com/Nabila9740" target="_blank" rel="noopener noreferrer" class="hover:text-primary-custom">GitHub</a>
+          <a href="https://www.linkedin.com/in/NabilaSharif01/" target="_blank" rel="noopener noreferrer" class="hover:text-primary-custom">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="resume-fallback-modal" class="modal">
+      <div class="modal-box glass-card max-w-md border border-white/15">
+        <h3 class="font-display font-bold text-lg text-primary-custom">Resume Not Uploaded Yet</h3>
+        <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed">
+          Place your PDF at <code class="font-mono-label text-xs px-1.5 py-0.5 rounded bg-base-300">public/resume/Nabila-Sharif-Resume.pdf</code> and rebuild to enable downloads.
+        </p>
+        <div class="modal-action mt-5 flex flex-wrap gap-2 justify-end">
+          <a href="mailto:nabilasharif1245@gmail.com?subject=Resume%20Request" class="btn btn-sm btn-gradient rounded-full px-4">Request via Email</a>
+          <form method="dialog"><button class="btn btn-sm btn-glass rounded-full px-4">Close</button></form>
+        </div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button aria-label="Close modal">close</button></form>
+    </dialog>
+
+    <script src="/assets/js/asset-manifest.js"></script>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

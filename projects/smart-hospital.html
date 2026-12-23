@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" data-theme="nabila-dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Project details for U-Care — Smart Hospital Queue Management System by Nabila Sharif. Verified GitHub repository."
+    />
+    <meta name="theme-color" content="#050914" />
+    <title>Smart Hospital Queue Management System — Nabila Sharif</title>
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nabila-portfolio-theme");
+          if (t === "nabila-light" || t === "nabila-dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a1124'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3ENS%3C/text%3E%3C/svg%3E"
+    />
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+
+  <body class="min-h-screen antialiased selection:bg-violet-500/30 selection:text-white">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <!-- Shared Navbar -->
+    <header id="site-navbar" class="site-navbar fixed top-0 inset-x-0 z-50">
+      <div class="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <a href="/#home" class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-primary-custom flex items-center gap-2.5 shrink-0">
+          <span class="w-9 h-9 rounded-xl flex items-center justify-center text-sm font-extrabold text-white shadow-lg" style="background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 65%, #38bdf8 100%)" aria-hidden="true">NS</span>
+          <span>Nabila<span class="text-gradient">.</span></span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+          <a href="/#home" class="nav-link-item">Home</a>
+          <a href="/#about" class="nav-link-item">About</a>
+          <a href="/#skills" class="nav-link-item">Skills</a>
+          <a href="/#education" class="nav-link-item">Education</a>
+          <a href="/#experience" class="nav-link-item">Experience</a>
+          <a href="/#projects" class="nav-link-item is-active" aria-current="page">Projects</a>
+          <a href="/#contact" class="nav-link-item">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button type="button" data-theme-toggle class="btn btn-sm btn-circle btn-glass" aria-label="Switch to light theme" aria-pressed="false" title="Switch to light theme">
+            <svg class="icon-sun w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+            <svg class="icon-moon w-4 h-4 text-violet-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+          <a href="/resume/Nabila-Sharif-Resume.pdf" data-resume-download class="hidden sm:inline-flex btn btn-sm btn-gradient rounded-full px-4 font-semibold">Resume</a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden btn btn-sm btn-square btn-glass" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg data-menu-open class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+            <svg data-menu-close class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden px-4 pt-2 pb-4">
+        <nav aria-label="Mobile navigation" class="glass-card p-3 flex flex-col gap-1 max-w-6xl mx-auto">
+          <a href="/#home" class="nav-link-item px-3 py-2.5">Home</a>
+          <a href="/#about" class="nav-link-item px-3 py-2.5">About</a>
+          <a href="/#skills" class="nav-link-item px-3 py-2.5">Skills</a>
+          <a href="/#education" class="nav-link-item px-3 py-2.5">Education</a>
+          <a href="/#experience" class="nav-link-item px-3 py-2.5">Experience</a>
+          <a href="/#projects" class="nav-link-item px-3 py-2.5 is-active">Projects</a>
+          <a href="/#contact" class="nav-link-item px-3 py-2.5">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="pt-28 pb-20 sm:pt-32">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Back Link -->
+        <a href="/#projects" class="inline-flex items-center gap-2 text-sm font-medium text-secondary-custom hover:text-primary-custom transition-colors mb-8">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+          <span>Back to Projects</span>
+        </a>
+
+        <!-- Header -->
+        <header class="reveal">
+          <div class="flex flex-wrap items-center gap-2.5 mb-4">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-500 border border-emerald-500/35">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
+              Verified on GitHub
+            </span>
+            <span class="tech-chip text-xs">Static Web Prototype</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-primary-custom leading-tight">
+            Smart Hospital Queue <span class="text-gradient">Management System</span>
+          </h1>
+          <p class="mt-2 text-base font-medium text-muted-custom">Project brand in repository: <strong class="text-primary-custom">U-Care</strong> &mdash; &ldquo;Your Health, Our Priority&rdquo;</p>
+
+          <p class="mt-5 text-base sm:text-lg text-secondary-custom leading-relaxed max-w-3xl">
+            U-Care is a multi-portal hospital queue and appointment interface built with semantic
+            HTML5 and a modular CSS3 design-token system. It separates patient, doctor, and
+            administrator workflows alongside an airport-style live token display board.
+          </p>
+
+          <!-- Links -->
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a
+              href="https://github.com/Nabila9740/Hospital-Management-System"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gradient rounded-full px-6 font-semibold gap-2"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path></svg>
+              <span>View GitHub Repository</span>
+            </a>
+            <span class="tech-chip px-4 py-2 text-xs">
+              Live Demo: Not deployed yet (editable)
+            </span>
+          </div>
+        </header>
+
+        <!-- Primary Visual Preview -->
+        <section class="mt-12 reveal reveal-delay-1" aria-label="Primary project preview">
+          <div class="glass-card overflow-hidden" data-asset-slot="hospital" data-asset-alt="U-Care Smart Hospital Queue Management System preview">
+            <img
+              data-asset-fallback
+              src="/images/projects/ucare-landing.svg"
+              alt="U-Care landing page design mockup from Hospital-Management-System repository"
+              class="w-full h-auto block bg-white"
+            />
+          </div>
+          <p class="mt-2.5 text-xs text-muted-custom">
+            Real asset sourced directly from <code class="font-mono-label">design_svgs/ucare_landing 1.svg</code> in the verified GitHub repository.
+          </p>
+        </section>
+
+        <!-- Overview & Problem Statement -->
+        <section class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">1. Project Overview</h2>
+            <p class="text-sm sm:text-base text-secondary-custom leading-relaxed">
+              Verified from the repository structure, U-Care organizes hospital workflows into 26
+              linked HTML pages across a public landing site, authentication views
+              (<code class="font-mono-label text-xs">login.html</code>, <code class="font-mono-label text-xs">register.html</code>),
+              a dedicated <code class="font-mono-label text-xs">live_display.html</code> token board, and
+              three distinct role-based portals: Patient, Doctor, and Admin.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">2. Problem Statement</h2>
+            <p class="text-sm sm:text-base text-secondary-custom leading-relaxed">
+              As expressed in the landing page copy (&ldquo;Skip the crowded waiting room. Know
+              your turn.&rdquo;), hospitals often face congested outpatient waiting areas where
+              patients lack clear visibility into their appointment order, doctor availability, and
+              live calling status.
+            </p>
+          </article>
+        </section>
+
+        <!-- Main Features -->
+        <section class="mt-6 glass-card p-6 sm:p-8 reveal">
+          <h2 class="font-display font-bold text-xl text-primary-custom mb-5">3. Verified Main Features</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-secondary-custom">
+            <div>
+              <h3 class="font-semibold text-primary-custom mb-2">Patient Portal (8 pages)</h3>
+              <ul class="space-y-1.5 list-disc list-inside text-muted-custom">
+                <li>Dashboard, find doctors, and book appointment views</li>
+                <li>My appointments &amp; digital token generated screen</li>
+                <li>Queue tracker, notifications, and profile management</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-semibold text-primary-custom mb-2">Doctor Portal (7 pages)</h3>
+              <ul class="space-y-1.5 list-disc list-inside text-muted-custom">
+                <li>Doctor dashboard and active patient queue screen</li>
+                <li>Consultation workflow and schedule management</li>
+                <li>History, notifications, and doctor profile views</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-semibold text-primary-custom mb-2">Admin Portal (7 pages)</h3>
+              <ul class="space-y-1.5 list-disc list-inside text-muted-custom">
+                <li>Admin dashboard, doctors list, and add-doctor form</li>
+                <li>Specialties and token settings configuration UI</li>
+                <li>Emergency queue handling and report preview screens</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-semibold text-primary-custom mb-2">Live Token Display Board</h3>
+              <ul class="space-y-1.5 list-disc list-inside text-muted-custom">
+                <li>Airport-style dark display showing currently called token &amp; chamber</li>
+                <li>Color-coded Calling, Waiting, and Completed status legend</li>
+                <li>Static queue table displaying doctor, room, and ETA columns</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tech Stack & Role -->
+        <section class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-4">4. Technology Stack</h2>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-chip">HTML5 (26 pages)</span>
+              <span class="tech-chip">CSS3 (6 stylesheets)</span>
+              <span class="tech-chip">CSS Custom Properties</span>
+              <span class="tech-chip">Figma Design SVGs (25)</span>
+            </div>
+            <p class="mt-4 text-xs text-muted-custom leading-relaxed">
+              Stylesheets: <code class="font-mono-label">base.css</code>, <code class="font-mono-label">auth.css</code>,
+              <code class="font-mono-label">patient.css</code>, <code class="font-mono-label">doctor.css</code>,
+              <code class="font-mono-label">admin.css</code>, and <code class="font-mono-label">live_display.css</code>.
+              No backend or JavaScript framework is present in the repository.
+            </p>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">5. My Role &amp; Contributions</h2>
+            <div class="placeholder-callout">
+              <p class="font-semibold text-primary-custom text-xs uppercase tracking-wider mb-1">Editable Placeholder</p>
+              <p class="text-xs leading-relaxed">
+                The repository currently contains one consolidated commit under
+                <code class="font-mono-label">Nabila9740</code> without a README contributor list.
+                Specify here whether this was an individual or team project and list your exact
+                contributions (e.g., UI pages designed, CSS architecture, or Figma mockups).
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Challenges & Solutions -->
+        <section class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">6. Development Challenges</h2>
+            <div class="placeholder-callout">
+              <p class="font-semibold text-primary-custom text-xs uppercase tracking-wider mb-1">Editable Placeholder</p>
+              <p class="text-xs leading-relaxed">
+                Add any real challenges you encountered while designing the multi-portal layout,
+                fixing file structure links, or organizing responsive styles across 26 pages.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card p-6 sm:p-7">
+            <h2 class="font-display font-bold text-xl text-primary-custom mb-3">7. Solutions Implemented (Verified)</h2>
+            <p class="text-sm text-secondary-custom leading-relaxed">
+              The repository implements a centralized design-token file
+              (<code class="font-mono-label text-xs">css/base.css</code>) defining shared neutrals,
+              spacing, typography, buttons, forms, tables, and modal primitives. Portal-specific
+              stylesheets (<code class="font-mono-label text-xs">patient.css</code>,
+              <code class="font-mono-label text-xs">doctor.css</code>,
+              <code class="font-mono-label text-xs">admin.css</code>) override accent tokens to keep
+              each role visually distinct while maintaining UI consistency.
+            </p>
+          </article>
+        </section>
+
+        <!-- Real Asset Gallery -->
+        <section class="mt-10 reveal" aria-labelledby="gallery-heading">
+          <h2 id="gallery-heading" class="font-display font-bold text-2xl text-primary-custom mb-5">
+            8. Repository Screen Gallery
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <figure class="glass-card overflow-hidden">
+              <img src="/images/projects/ucare-dashboard.svg" alt="U-Care patient dashboard design screen" class="w-full aspect-[16/9] object-cover object-top bg-white" loading="lazy" />
+              <figcaption class="px-4 py-3 text-xs text-muted-custom">Patient Dashboard (<code class="font-mono-label">ucare_dashboard 1.svg</code>)</figcaption>
+            </figure>
+            <figure class="glass-card overflow-hidden">
+              <img src="/images/projects/ucare-queue-tracker.svg" alt="U-Care patient queue tracker design screen" class="w-full aspect-[16/9] object-cover object-top bg-white" loading="lazy" />
+              <figcaption class="px-4 py-3 text-xs text-muted-custom">Queue Tracker (<code class="font-mono-label">ucare_queue_tracker 1.svg</code>)</figcaption>
+            </figure>
+            <figure class="glass-card overflow-hidden">
+              <img src="/images/projects/ucare-doctor-dashboard.svg" alt="U-Care doctor dashboard design screen" class="w-full aspect-[16/9] object-cover object-top bg-white" loading="lazy" />
+              <figcaption class="px-4 py-3 text-xs text-muted-custom">Doctor Dashboard (<code class="font-mono-label">ucare_doctor_dashboard 1.svg</code>)</figcaption>
+            </figure>
+            <figure class="glass-card overflow-hidden">
+              <img src="/images/projects/ucare-admin-dashboard.svg" alt="U-Care admin dashboard design screen" class="w-full aspect-[16/9] object-cover object-top bg-white" loading="lazy" />
+              <figcaption class="px-4 py-3 text-xs text-muted-custom">Admin Dashboard (<code class="font-mono-label">ucare_admin_dashboard 1.svg</code>)</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Future Improvements -->
+        <section class="mt-10 glass-card p-6 sm:p-8 reveal">
+          <h2 class="font-display font-bold text-xl text-primary-custom mb-4">9. Future Improvements</h2>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-secondary-custom">
+            <li class="flex items-start gap-2"><span class="text-sky-400" aria-hidden="true">&rarr;</span> Connect forms and portals to a real backend &amp; SQL database.</li>
+            <li class="flex items-start gap-2"><span class="text-sky-400" aria-hidden="true">&rarr;</span> Add real-time token updates on the Live Display Board via WebSockets or polling.</li>
+            <li class="flex items-start gap-2"><span class="text-sky-400" aria-hidden="true">&rarr;</span> Implement authenticated role-based access control for patients, doctors, and admins.</li>
+            <li class="flex items-start gap-2"><span class="text-sky-400" aria-hidden="true">&rarr;</span> Add a full repository README with setup steps and live deployment URL.</li>
+          </ul>
+        </section>
+
+        <!-- Bottom Navigation -->
+        <div class="mt-12 flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-white/10">
+          <a href="/#projects" class="btn btn-glass rounded-full px-5">&larr; Back to Projects</a>
+          <a href="/projects/mediconnect.html" class="btn btn-gradient rounded-full px-5">Next: MediConnect &rarr;</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-white/10 py-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <p class="text-xs text-muted-custom">&copy; <span data-current-year>2026</span> Nabila Sharif &middot; United International University (UIU)</p>
+        <div class="flex flex-wrap items-center gap-5 text-xs text-secondary-custom">
+          <a href="/#home" class="hover:text-primary-custom">Home</a>
+          <a href="/#projects" class="hover:text-primary-custom">Projects</a>
+          <a href="/#contact" class="hover:text-primary-custom">Contact</a>
+          <a href="https://github.com/Nabila9740" target="_blank" rel="noopener noreferrer" class="hover:text-primary-custom">GitHub</a>
+          <a href="https://www.linkedin.com/in/NabilaSharif01/" target="_blank" rel="noopener noreferrer" class="hover:text-primary-custom">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="resume-fallback-modal" class="modal">
+      <div class="modal-box glass-card max-w-md border border-white/15">
+        <h3 class="font-display font-bold text-lg text-primary-custom">Resume Not Uploaded Yet</h3>
+        <p class="mt-2.5 text-sm text-secondary-custom leading-relaxed">
+          Place your PDF at <code class="font-mono-label text-xs px-1.5 py-0.5 rounded bg-base-300">public/resume/Nabila-Sharif-Resume.pdf</code> and rebuild to enable downloads.
+        </p>
+        <div class="modal-action mt-5 flex flex-wrap gap-2 justify-end">
+          <a href="mailto:nabilasharif1245@gmail.com?subject=Resume%20Request" class="btn btn-sm btn-gradient rounded-full px-4">Request via Email</a>
+          <form method="dialog"><button class="btn btn-sm btn-glass rounded-full px-4">Close</button></form>
+        </div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button aria-label="Close modal">close</button></form>
+    </dialog>
+
+    <script src="/assets/js/asset-manifest.js"></script>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
